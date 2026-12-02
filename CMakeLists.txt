@@ -12,6 +12,7 @@ message("Build type: ${CMAKE_BUILD_TYPE}")
 add_compile_definitions(INPUT_DIR="${CMAKE_CURRENT_SOURCE_DIR}/input")
 
 add_subdirectory(day1)
+add_subdirectory(day2)
 
 set(CMAKE_CXX_FLAGS
     "-Wall -Wextra -Wnon-virtual-dtor -Wold-style-cast -Wcast-align\
